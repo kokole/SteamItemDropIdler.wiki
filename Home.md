@@ -9,5 +9,5 @@ SteamItemDropIdler is a tool that allows you to idle Steam games for item drops.
 - Command line parameter support
 
 # Supported games:
-	- Team Fortress 2
-	- Games that use the Inventory Service Steam API (Killing Floor 2, Rust, Unturned...)
+- Team Fortress 2
+- Games that use the Inventory Service Steam API (Killing Floor 2, Rust, Unturned...)
