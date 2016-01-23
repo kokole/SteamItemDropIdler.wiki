@@ -1,5 +1,3 @@
-In alphabetical order:
-
 * Killing Floor 2<br>
 AppID: 232090<br>
 Drop List Definition: 900000
