@@ -1,4 +1,4 @@
-1. Download and extract the release to some folder from here if you have not already: https://github.com/kokole/SteamItemDropIdler/releases/download/v2.0/SteamItemDropIdler.zip
+1. Download and extract the release to some folder from here if you have not already: https://github.com/kokole/SteamItemDropIdler/releases/download/v2.01/SteamItemDropIdler.zip
 2. Make sure Steam is not running. SteamItemDropIdler may not work properly without this step
 3. If you have Steam installed, rename your Steam folder to something else. For example, if your Steam installation is in "C:\Program Files (x86)\Steam", rename it to "C:\Program Files (x86)\Steam123". SteamItemDropIdler may not work properly without this step
 4. Run SteamItemDropIdler
